@@ -1,1 +1,1 @@
-Welcome to the Thing-Addams wiki!
+Welcome to the Miss Addams wiki!
